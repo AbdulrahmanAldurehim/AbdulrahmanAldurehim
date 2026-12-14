@@ -1,6 +1,6 @@
 ## Hi, I am Abdulrahman
 
-Information Systems student at **Shaqra University**, based in Riyadh, Saudi Arabia. Expected to graduate in 2027.
+Senior Information Systems student at **Shaqra University**, based in Riyadh, Saudi Arabia. Expected to graduate in 2027.
 
 I am working toward back-end development, and I am especially interested in what happens after the data is collected: turning operational records into something a decision maker can actually use.
 
